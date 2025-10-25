@@ -1,0 +1,71 @@
+/*==============================
+    1.8 Career Section
+==============================*/
+.expericence_area{
+	width: 150px;
+	height: 150px;
+	background-color: var(--primary);
+	border-radius: 100px 100px 100px 0;
+	display: flex;
+	display: -webkit-flex;
+    flex-wrap: wrap;
+	-webkit-flex-wrap: wrap;
+    align-items: center;
+	-webkit-align-items: center;
+    justify-content: center;
+	-webkit-justify-content: center;
+	align-content: center;
+	-webkit-align-content: center;
+	text-align: center;
+    padding: 20px 30px;
+	position: absolute;
+    right: 12%;
+    top: 20%;
+}
+.expericence_area>span{
+	display: block;
+	flex: 0 0 100%;
+	-webkit-flex: 0 0 100%;
+	font-size: 40px;
+	line-height: 42px;
+	font-weight: var(--fw-600);
+	color: var(--white);
+}
+.expericence_area>p{
+	color: var(--white);
+	margin-bottom: 0;
+	margin-top: 6px;
+}
+.vcan_box{
+	max-width: 45%;
+	flex: 0 0 45%;
+	-webkit-flex: 0 0 45%;
+	padding-right: 20px;
+	display: flex;
+	display: -webkit-flex;
+	align-items: center;
+	-webkit-align-items: center;
+}
+.vcan_icon{
+	width: 80px;
+	height: 80px;
+	line-height: 80px;
+	flex: 0 0 80px;
+	-webkit-flex: 0 0 80px;
+	text-align: center;
+	border-radius: 0 100px 100px 100px;
+}
+.vcan_content{
+	padding-left: 15px;
+	flex: 0 0 calc(100% - 80px);
+	-webkit-flex: 0 0 calc(100% - 80px);
+	max-width: calc(100% - 80px);
+}
+.vcan_content h4{
+	margin-bottom: 2px;
+}
+.vcan_content p{
+	margin-bottom: 0;
+	color: var(--secondary);
+	font-weight: var(--fw-600);
+}

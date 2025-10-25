@@ -1,0 +1,52 @@
+/*==============================
+    1.1 Header Section
+==============================*/
+.header{
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 100%;
+	z-index: 3;
+}
+.nav>.nav-item{
+	padding-top: 15px;
+	padding-bottom: 15px;
+}
+.nav>.nav-item:not(:last-child){
+	margin-right: 20px;
+}
+.nav .nav-link{
+	color: var(--black);
+	padding: 5px 10px;
+}
+.nav .nav-link.active,
+.nav .nav-link:hover{
+	color: var(--primary-2);
+}
+.menu-area .nav .nav-link.active{
+	font-weight: var(--fw-500);
+}
+.nav .theme-dropdown{
+    position: absolute;
+    top: 100%;
+    left: 0;
+    padding: 15px 0;
+    z-index: 1;
+    min-width: 230px;
+	background-color: #fff;
+    box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+    -webkit-box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+    -moz-box-shadow: 0 6px 15px rgba(0,0,0,0.05);
+	border-top: 1px solid var(--primary);
+	transform: translateY(20px);
+	-webkit-transform: translateY(20px);
+	opacity: 0;
+	visibility: hidden;
+	transition: var(--ease-transition);
+}
+.has-dropdown:hover .theme-dropdown{
+	transform: translateY(0);
+	-webkit-transform: translateY(0);
+	opacity: 1;
+	visibility: visible;
+}

@@ -1,0 +1,101 @@
+/*==============================
+    2.4 About Us Page
+==============================*/
+.In-box{
+	padding: 30px;
+    position: relative;
+}
+.col-md-4:nth-child(2) .In-box::after{
+	content: '';
+    position: absolute;
+    right: -12px;
+    top: 0;
+    width: 1px;
+    height: 100%;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.1) 50%, rgba(0, 0, 0, 0) 100%);
+}
+.col-md-4:nth-child(2) .In-box::before{
+	content: '';
+    position: absolute;
+    left: -12px;
+    top: 0;
+    width: 1px;
+    height: 100%;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0) 0%, rgba(0, 0, 0, 0.1) 50%, rgba(0, 0, 0, 0) 100%);
+}
+.job-locations .happ-canimg::after{
+	display: none;
+}
+.job-locations .happ_candi{
+	left: 0;
+	top: 30%;
+}
+.job-locations .available_job_main{
+	top: 10%;
+}
+.success_jobs{
+	position: absolute;
+    right: 10%;
+    bottom: 10%;
+}
+.success_jobs .available_job{
+	animation: MoveLeftRightTopBottom 10s infinite;
+}
+@keyframes MoveLeftRightTopBottom{
+	0%{
+		transform:translate(0px, 0px);
+	}
+	50%{
+		transform:translate(-15px, -15px);
+	}
+	100%{
+		transform:translate(0px, 0px);
+	}
+}
+.d-users{
+	width: 50px;
+	height: 50px;
+	border-radius: 50%;
+	background-color: var(--white);
+	box-shadow: 0 0 10px rgba(0,0,0,0.05);
+    -webkit-box-shadow: 0 0 10px rgba(0,0,0,0.05);
+	padding: 5px;
+	position: absolute;
+}
+.d-users>img{
+	border-radius: 50%;
+}
+.d-users::after{
+	content: '';
+    position: absolute;
+    left: 50%;
+    transform: translateX(-50%);
+    -webkit-transform: translateX(-50%);
+    top: calc(100% - 3px);
+    border: 10px solid transparent;
+    border-top-color: #ffffff;
+    border-bottom: none;
+}
+.candit-user1{
+	right: 40%;
+	top: 34%;
+}
+.candit-user2{
+	left: 23%;
+	bottom: 10%;
+}
+.dollar_icon{
+	position: absolute;
+	left: 30%;
+	top: 0;
+	animation: IconRotate 8s infinite;
+}
+.team-mem-content .social-icon>li>a{
+	border-color: var(--body-text-color);
+}
+.team-mem-content .social-icon>li>a:hover{
+	border-color: var(--primary);
+}
+.team-mem-content .social-icon>li>a:hover svg path{
+	fill: var(--white);
+}

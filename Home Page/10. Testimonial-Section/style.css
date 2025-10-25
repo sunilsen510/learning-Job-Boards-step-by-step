@@ -1,0 +1,105 @@
+/*==============================
+    1.10 Testimonial Section
+==============================*/
+.testi_leftarea{
+	padding-right: 100px;
+}
+.satisfied-user{
+	background-color: rgba(255, 255, 255, 0.47);
+	border-radius: 2px solid var(--white);
+	box-shadow: 0 4px 27px rgba(0, 0, 0, 0.05);
+	-webkit-box-shadow: 0 4px 27px rgba(0, 0, 0, 0.05);
+	padding: 20px;
+	display: inline-block;
+	position: absolute;
+    right: 0;
+    bottom: 0;
+    backdrop-filter: blur(10px);
+	-webkit-backdrop-filter: blur(10px);
+	border-radius: var(--radius-20);
+}
+.satisfied-user ul li{
+	display: inline-block;
+	width: 50px;
+	height: 50px;
+	border-radius: 50%;
+	overflow: hidden;
+	border: 1px solid var(--white);
+}
+.satisfied-user ul li>img{
+	height: 100%;
+	object-fit: cover;
+}
+.satisfied-user ul li:last-child{
+	background-color: var(--primary);
+	color: var(--white);
+	font-weight: var(--fw-500);
+	font-size: 14px;
+	line-height: 50px;
+	text-align: center;
+}
+.satisfied-user ul li+li{
+	margin-left: -15px;
+}
+.testi-img{
+	flex: 0 0 70px;
+	-webkit-flex: 0 0 70px;
+	max-height: 70px;
+	height: 70px;
+	border-radius: 50%;
+	overflow: hidden;
+}
+.testi-img>img{
+	height: 100%;
+	object-fit: cover;
+}
+.testi_Rcontent{
+	flex: 0 0 calc(100% - 150px);
+	-webkit-flex: 0 0 calc(100% - 150px);
+	max-height: calc(100% - 150px);
+	padding-left: 15px;
+}
+.testimonial_rating{
+	display: flex;
+	display: -webkit-flex;
+	gap: 4px;
+}
+.testimonial_rating li{
+	display: inline-block;
+}
+.testimonial_rating li svg{
+	height: 12px;
+	width: auto;
+}
+.testimonial_slide .owl-nav{
+	display: flex;
+	display: -webkit-flex;
+	flex-wrap: wrap;
+	-webkit-flex-wrap: wrap;
+	position: absolute;
+    right: 0;
+    bottom: 10px;
+	gap: 15px;
+}
+.testimonial_slide .owl-nav .owl-prev,
+.testimonial_slide .owl-nav .owl-next{
+	width: 50px;
+	height: 50px;
+	text-align: center;
+	border-radius: 50%;
+	background-color: #E6F7F1 !important;
+	border: 1px solid var(--primary) !important;
+}
+.testimonial_slide .owl-nav .owl-prev:hover,
+.testimonial_slide .owl-nav .owl-next:hover{
+	background-color: var(--primary) !important;
+}
+.testimonial_slide .owl-nav .owl-prev:hover svg path,
+.testimonial_slide .owl-nav .owl-next:hover svg path{
+	stroke: var(--white);
+}
+.testimonial_slide .owl-nav .owl-prev svg,
+.testimonial_slide .owl-nav .owl-next svg{
+	transform: translateY(-1px);
+	-webkit-transform: translateY(-1px);
+}

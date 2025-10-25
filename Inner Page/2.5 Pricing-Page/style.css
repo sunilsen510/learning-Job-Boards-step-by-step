@@ -1,0 +1,48 @@
+/*==============================
+    2.6 Pricing Page
+==============================*/
+.price-top{
+	background-color: var(--green-light);
+    padding: 18px;
+    border-radius: var(--radius-10);
+}
+.plan-name>span{
+	background-color: var(--primary);
+	color: var(--white);
+	border-radius: 5px;
+	padding: 3px 5px;
+    line-height: 16px;
+    display: inline-block;
+}
+.plan-price>span{
+	font-weight: var(--fw-400);
+	font-size: 14px;
+}
+.plan-feature-row .row{
+	border-radius: var(--radius-10);
+	padding: 15px 10px;
+}
+.plan-feature-row .row:nth-child(odd){
+	background-color: #f6f6f6;
+}
+.pricing-table{
+	padding: 50px;
+	border-radius: var(--radius-10);
+	min-height: 100%;
+    display: flex;
+    display: -webkit-flex;
+    flex-wrap: wrap;
+    -webkit-flex-wrap: wrap;
+    flex-direction: column;
+    -webkit-flex-direction: column;
+    justify-content: space-between;
+    -webkit-justify-content: space-between;
+}
+.price-middle{
+	padding: 40px 0;
+	box-shadow: 0 25px 90px rgba(0, 0, 0, 0.04);
+    -webkit-box-shadow: 0 25px 90px rgba(0, 0, 0, 0.04);
+}
+.popular-plan{
+	border-top: 4px solid var(--primary);
+}

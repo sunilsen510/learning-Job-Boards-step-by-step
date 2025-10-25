@@ -1,0 +1,54 @@
+/*==============================
+    2.7 Blog Page
+==============================*/
+.border-bottom-gray::after{
+	content: '';
+	position: absolute;
+	left: 12px;
+	bottom: 0;
+	width: calc(100% - 24px);
+	height: 1px;
+	background-color: var(--gray-color);
+}
+.blog-limg{
+	height: 400px;
+	border-radius: var(--radius-20);
+	overflow: hidden;
+}
+.blog-tag{
+	background-color: var(--primary);
+	padding: 4px;
+	display: inline-block;
+	font-size: 14px;
+	border-radius: 5px;
+	font-weight: var(--fw-500);
+	color: var(--white);
+}
+.blog-date{
+	font-size: 14px;
+	margin-top: 12px;
+}
+.post-meta{
+	display: flex;
+	display: -webkit-flex;
+	align-items: center;
+	-webkit-align-items: center;
+}
+.post-meta>li{
+	display: inline-block;
+	padding-right: 30px;
+	position: relative;
+}
+.post-meta>li:last-child{
+	padding-right: 0;
+}
+.post-meta>li:not(:last-child):after{
+    content: '';
+    position: absolute;
+    top: 8px;
+    right: 12px;
+    width: 5px;
+    height: 5px;
+    background-color: var(--body-text-color);
+    border-radius: 50%;
+}

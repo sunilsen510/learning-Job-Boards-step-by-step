@@ -1,0 +1,238 @@
+/*==============================
+    1.2 Hero Section
+==============================*/
+.hero-section{
+	padding: 180px 0 0;
+	overflow: hidden;
+	background-image: url('../images/hero-bg.png');
+	background-repeat: no-repeat;
+	background-position: center top;
+	background-size: cover;
+}
+.hero-top-content h1{
+	font-size: 112px;
+	line-height: 154px;
+}
+.text-middle-img{
+	margin-top: -44px;
+}
+.dots-circle-shape{
+	position: absolute;
+	right: 0;
+	bottom: 0;
+	z-index: -1;
+}
+.hero-form {
+    background-color: rgb(255 255 255 / 13%);
+    border: 2px solid rgb(255 255 255 / 97%);
+    box-shadow: 0 25px 40px rgba(0,0,0,0.03);
+    -webkit-box-shadow: 0 25px 40px rgba(0,0,0,0.03);
+    padding: 30px;
+    border-radius: var(--radius-20);
+}
+.input-area{
+	gap: 16px;
+}
+.input-area>div:not(:last-child){
+	flex: 1;
+	-webkit-flex: 1;
+}
+.input-area input:not(input[type="submit"]){
+	background-color: var(--white);
+	border-radius: var(--radius-10);
+	border: none;
+}
+.input-area input:not(input[type="submit"])::-moz-placeholder{
+	opacity: 1;
+	color: var(--body-text-color);
+}
+.input-area input:not(input[type="submit"])::-webkit-placeholder{
+	opacity: 1;
+	color: var(--body-text-color);
+}
+.input-area input:not(input[type="submit"])::placeholder{
+	opacity: 1;
+	color: var(--body-text-color);
+}
+.hero-leftarea{
+	margin-top: -60px;
+}
+.hero-leftarea::after{
+	content: '';
+    position: absolute;
+    left: 0;
+    bottom: -42%;
+    width: 510px;
+    height: 510px;
+    background: #17462e;
+    border-radius: 50%;
+}
+.hero-Limg{
+	z-index: 1;
+    position: relative;
+	transform: translateX(70px);
+	-webkit-transform: translateX(70px);
+}
+.available_job_main{
+	position: absolute;
+	right: 50px;
+	top: 30%;
+	z-index: 1;
+}
+.available_job{
+	box-shadow: 0 0 10px rgba(0,0,0,0.05);
+	-webkit-box-shadow: 0 0 10px rgba(0,0,0,0.05);
+	border-radius: var(--radius-20);
+	padding: 12px 32px;
+	font-size: 34px;
+	line-height: 34px;
+	text-align: center;
+	font-weight: var(--fw-600);
+	background-color: var(--white);
+	animation: MoveLeftRight 7s infinite;
+}
+.available_job>span{
+	display: block;
+	font-size: 16px;
+	line-height: 20px;
+	color: var(--body-text-color);
+	font-weight: var(--fw-400);
+	padding-top: 6px;
+}
+.job-border{
+	position: absolute;
+	right: -17px;
+	top: -7px;
+	width: calc(100% + 32px);
+	height: calc(100% + 20px);
+	background-image: url('../images/round-box.svg');
+	background-repeat: no-repeat;
+	background-size: 100%;
+	z-index: -1;
+	transform: rotate(8deg);
+	-webkit-transform: rotate(8deg);
+	animation: RotatelR 8s infinite;
+}
+.happ_candi{
+	position: absolute;
+	left: -15%;
+	top: 40%;
+	box-shadow: 0 0 10px rgba(0,0,0,0.05);
+	-webkit-box-shadow: 0 0 10px rgba(0,0,0,0.05);
+	border-radius: var(--radius-40);
+	padding: 10px 30px 10px 10px;
+	font-size: 28px;
+	line-height: 28px;
+	color: var(--black);
+	font-weight: var(--fw-600);
+	background-color: var(--white);
+	display: flex;
+	display: -webkit-flex;
+	align-items: center;
+	-webkit-align-items: center;
+	animation: MoveUpDown 6s infinite;
+	z-index: 1;
+}
+.happ-canimg{
+	width: 50px;
+	height: 50px;
+	border-radius: 50%;
+	display: block;
+	position: relative;
+}
+.happ-canimg>img{
+	width: 100%;
+	height: 100%;
+	object-fit: cover;
+	border-radius: 50%;
+}
+.happ-canimg::after{
+	content: '';
+	position: absolute;
+	right: 0;
+	bottom: 0;
+	width: 14px;
+	height: 14px;
+	background-color: #37B853;
+	border-radius: 50%;
+	z-index: 1;
+	border: 2px solid var(--white);
+}
+.happ-cancontent>span{
+	display: block;
+	font-size: 16px;
+	line-height: 20px;
+	color: var(--body-text-color);
+	font-weight: var(--fw-400);
+	padding-top: 3px;
+}
+.link_icon{
+	position: absolute;
+    right: 16%;
+    bottom: 20%;
+	animation: IconRotate 8s infinite;
+	z-index: 1;
+}
+.heart_icon{
+	position: absolute;
+    left: 0;
+    bottom: 14%;
+	animation: IconRotate 8s infinite;
+	z-index: 1;
+}
+.like_icon{
+	position: absolute;
+    left: 5%;
+    top: 28%;
+	z-index: 1;
+}
+@keyframes MoveLeftRight{
+	0%{
+		transform:translate(0px, 0px);
+	}
+	50%{
+		transform:translate(-15px, 0px);
+	}
+	100%{
+		transform:translate(0px, 0px);
+	}
+}
+@keyframes MoveUpDown{
+	0%{
+		transform:translate(0px, 0px);
+	}
+	50%{
+		transform:translate(0, -15px);
+	}
+	100%{
+		transform:translate(0px, 0px);
+	}
+}
+@keyframes RotatelR{
+	0%{
+		transform:rotate(8deg);
+	}
+	50%{
+		transform:rotate(28deg);
+	}
+	100%{
+		transform:rotate(8deg);
+	}
+} 
+@keyframes IconRotate{
+	0%{
+		transform:rotate(0deg);
+	}
+	25%{
+		transform:rotate(28deg);
+	}
+	50%{
+		transform:rotate(0deg);
+	}
+	75%{
+		transform:rotate(-28deg);
+	}
+	100%{
+		transform:rotate(0deg);
+	}
+}

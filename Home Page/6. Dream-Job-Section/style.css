@@ -1,0 +1,44 @@
+/*==============================
+    1.6 Dream Job Section
+==============================*/
+.dream_job_box{
+	padding: 60px 150px;
+	border-radius: 40px;
+}
+.dream_job_box .theme-btn{
+	margin: 0 10px;
+}
+.dream_job_box .outline-btn{
+	color: var(--white);
+}
+.dream_job_box .theme-btn:hover,
+.dream_job_box .theme-btn:focus{
+	background-color: var(--white);
+	color: var(--black);
+}
+.job-img1{
+    position: absolute;
+    left: 40px;
+    top: 0;
+}
+.job-img2{
+    position: absolute;
+    right: 60px;
+    top: 40px;
+}
+.job-img3{
+	position: absolute;
+    right: 60px;
+    bottom: 20px;
+}
+.job-img3>img{
+	width: 120px;
+}
+.job-img4{
+    position: absolute;
+    left: 170px;
+    bottom: 30px;
+}
+.job-img4>img{
+	width: 50px;
+}

@@ -1,0 +1,62 @@
+/*==============================
+    1.9 How it work Section
+==============================*/
+.work-step-inner{
+	background-color: var(--white);
+	box-shadow: 0 25px 90px rgba(0, 0, 0, 0.04);
+	-webkit-box-shadow: 0 25px 90px rgba(0, 0, 0, 0.04);
+	border-radius: var(--radius-20);
+}
+.work-step-inner .col-md-4:nth-child(2) .step-box::before{
+    content: '';
+    position: absolute;
+    left: -6px;
+    top: 0;
+    width: 1px;
+    height: 100%;
+	background: linear-gradient(0deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.1) 50%, rgba(0,0,0,0) 100%);
+}
+.work-step-inner .col-md-4:nth-child(2) .step-box::after{
+    content: '';
+    position: absolute;
+    right: -6px;
+    top: 0;
+    width: 1px;
+    height: 100%;
+	background: linear-gradient(0deg, rgba(0,0,0,0) 0%, rgba(0,0,0,0.1) 50%, rgba(0,0,0,0) 100%);
+}
+.step-box{
+	min-height: 370px;
+	display: flex;
+	display: -webkit-flex;
+    flex-wrap: wrap;
+	-webkit-flex-wrap: wrap;
+    align-content: center;
+	-webkit-align-content: center;
+    flex-direction: column;
+	-webkit-flex-direction: column;
+    align-items: center;
+	-webkit-align-items: center;
+    justify-content: center;
+	-webkit-justify-content: center;
+	padding: 50px;
+	position: relative;
+}
+.stepbox-icon{
+	margin: 0 auto 16px;
+}
+.work-number{
+	width: 60px;
+	height: 60px;
+	line-height: 60px;
+	background-color: var(--primary);
+	border-radius: 50% 0 50% 50%;
+	color: var(--white);
+	text-align: center;
+	font-weight: var(--fw-500);
+	position: absolute;
+	bottom: -30px;
+	left: 50%;
+	transform: translateX(-50%);
+	-webkit-transform: translateX(-50%);
+}

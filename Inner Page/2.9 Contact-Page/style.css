@@ -1,0 +1,15 @@
+/*==============================
+    2.3 Contact Us Page
+==============================*/
+.contact_us .step-box{
+	min-height: auto;
+}
+.contact_us .cont-icon{
+	width: 50px;
+	margin-bottom: 0.9rem;
+	position: inherit;
+}
+.contact-form .form-group textarea{
+	height: 200px;
+	resize: none;
+}

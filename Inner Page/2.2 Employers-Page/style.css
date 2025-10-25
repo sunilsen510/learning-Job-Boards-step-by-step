@@ -1,0 +1,17 @@
+/*==============================
+    2.5 Employers Page
+==============================*/
+.inner-card{
+	padding: 30px 20px;
+	border-radius: var(--radius-10);
+	margin-bottom: 24px;
+	transition: var(--ease-transition);
+}
+.inner-card:hover{
+	background-color: #f6f6f6;
+	border-color: #f6f6f6;
+}
+
+
+/* employers-details css */
+

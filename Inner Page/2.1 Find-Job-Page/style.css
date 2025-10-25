@@ -1,0 +1,175 @@
+/*==============================
+    2. Inner Pages
+==============================*/
+/*==============================
+    2.1 Find Jobs Page
+==============================*/
+.inner-hero{
+	overflow: hidden;
+	background-color: var(--green-light);
+}
+.inner-hero .dots-circle-shape{
+	bottom: -100%;
+}
+.inner-hero h1{
+	font-size: var(--heading-2);
+	margin-bottom: 16px;
+}
+.sort-by select{
+	min-width: 162px;
+	appearance: none;
+    -moz-appearance: none;
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="14" viewBox="0 0 24 14" fill="none"><path d="M11.9991 13.09C11.8558 13.0901 11.7139 13.062 11.5815 13.0071C11.4492 12.9523 11.329 12.8718 11.2278 12.7703L0.318728 1.86127C-0.107545 1.435 -0.107545 0.744727 0.318728 0.318728C0.745 -0.107272 1.43527 -0.107545 1.86127 0.318728L11.9991 10.4565L22.1369 0.318728C22.5631 -0.107545 23.2534 -0.107545 23.6794 0.318728C24.1054 0.745 24.1057 1.43527 23.6794 1.86127L12.7703 12.7703C12.6692 12.8718 12.549 12.9523 12.4166 13.0071C12.2842 13.062 12.1423 13.0901 11.9991 13.09Z" fill="black"/></svg>');
+    background-position: calc(100% - 12px) center;
+    background-repeat: no-repeat;
+    background-size: 13px;
+	padding-right: 35px;
+}
+.filters-outer{
+	position: relative;
+    background: var(--white);
+	box-shadow: 0 25px 90px rgba(0, 0, 0, 0.04);
+    -webkit-box-shadow: 0 25px 90px rgba(0, 0, 0, 0.04);
+    border-radius: var(--radius-10);
+    margin-bottom: 30px;
+    padding: 30px 20px 0;
+	border: 1px solid rgba(0, 175, 116, 0.2);
+}
+.filter_block{
+	margin-bottom: 40px;
+	position: relative;
+}
+.filter_block:last-child{
+	margin-bottom: 30px;
+}
+.filter_block:not(:last-child):after {
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -21px;
+    width: 100%;
+    height: 1px;
+    background: linear-gradient(90deg, rgba(0,0,0,0.03) 0%, rgba(0,0,0,0.1) 50%, rgba(0,0,0,0.03) 100%);
+}
+.filter_block>label{
+	margin-bottom: 10px;
+	width: 100%;
+	color: var(--secondary);
+	font-size: 18px;
+	font-weight: var(--fw-600);
+}
+.filter_block input{
+	padding-left: 40px;
+}
+.filter_block select{
+	padding-left: 40px;
+	padding-right: 35px;
+	appearance: none;
+    -moz-appearance: none;
+    background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="24" height="14" viewBox="0 0 24 14" fill="none"><path d="M11.9991 13.09C11.8558 13.0901 11.7139 13.062 11.5815 13.0071C11.4492 12.9523 11.329 12.8718 11.2278 12.7703L0.318728 1.86127C-0.107545 1.435 -0.107545 0.744727 0.318728 0.318728C0.745 -0.107272 1.43527 -0.107545 1.86127 0.318728L11.9991 10.4565L22.1369 0.318728C22.5631 -0.107545 23.2534 -0.107545 23.6794 0.318728C24.1054 0.745 24.1057 1.43527 23.6794 1.86127L12.7703 12.7703C12.6692 12.8718 12.549 12.9523 12.4166 13.0071C12.2842 13.062 12.1423 13.0901 11.9991 13.09Z" fill="black"/></svg>');
+    background-position: calc(100% - 12px) center;
+    background-repeat: no-repeat;
+    background-size: 13px;
+}
+.filter_block select option:checked,
+.filter_block select option:hover{
+	background-color: var(--primary);
+	color: var(--white);
+}
+.filter_block .position-icon{
+	position: absolute;
+	left: 14px;
+    top: 16px;
+}
+.filter_block ul li{
+	display: block;
+	margin-bottom: 10px;
+	padding-top: 6px;
+}
+.filter_block ul li:last-child{
+	margin-bottom: 0;
+}
+.filter_block ul li input{
+	display: none;
+}
+.category-checkmark label span,
+.category-radiomark label span{
+	cursor: pointer;
+	position: relative;
+	padding-left: 36px;
+}
+.category-checkmark label span::after,
+.category-radiomark label span::after{
+	content: '';
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 22px;
+	height: 22px;
+	border: 1px solid var(--gray-color);
+	border-radius: 5px;
+}
+.category-radiomark label span::after{
+	border-radius: 50%;
+}
+.category-radiomark label span::before{
+	content: '';
+	position: absolute;
+	left: 6px;
+	top: 6px;
+	width: 10px;
+	height: 10px;
+	background-color: var(--white);
+	border-radius: 50%;
+	opacity: 0;
+	z-index: 1;
+}
+.category-checkmark label span::before{
+	content: '';
+	position: absolute;
+	left: 0;
+	top: 0;
+	width: 22px;
+	height: 22px;
+	background-image: url('data:image/svg+xml,<svg xmlns="http://www.w3.org/2000/svg" width="15" height="15" viewBox="0 0 15 15" fill="none"><path d="M1.55916 6.67799C1.26393 6.67882 0.974969 6.76321 0.725703 6.92142C0.476436 7.07962 0.277055 7.30517 0.150625 7.57196C0.0241944 7.83875 -0.0241172 8.13588 0.0112789 8.42899C0.046675 8.72209 0.164332 8.99918 0.350639 9.22821L4.32226 14.0934C4.46386 14.2693 4.64538 14.4088 4.85173 14.5004C5.05808 14.592 5.28331 14.633 5.50871 14.6201C5.99078 14.5942 6.426 14.3363 6.70348 13.9123L14.9535 0.625589C14.9549 0.623369 14.9563 0.621176 14.9578 0.61901C15.0352 0.500154 15.0101 0.264614 14.8503 0.116645C14.8064 0.0760104 14.7546 0.0447921 14.6982 0.0249121C14.6418 0.00503218 14.5819 -0.0030885 14.5223 0.00105041C14.4626 0.00518932 14.4044 0.0215002 14.3513 0.0489783C14.2981 0.0764564 14.2512 0.11452 14.2133 0.160825C14.2104 0.164466 14.2073 0.168051 14.2042 0.171582L5.88389 9.57227C5.85224 9.60804 5.81378 9.63717 5.77077 9.65796C5.72776 9.67874 5.68105 9.69078 5.63335 9.69336C5.58565 9.69594 5.53791 9.68901 5.4929 9.67299C5.4479 9.65696 5.40653 9.63215 5.3712 9.6L2.60985 7.08716C2.32306 6.82426 1.94822 6.67828 1.55916 6.67799Z" fill="white"/></svg>');
+	background-size: 11px;
+	background-position: center;
+	background-repeat: no-repeat;
+	opacity: 0;
+	z-index: 1;
+}
+.category-checkmark label input:checked + span::after,
+.category-radiomark label input:checked + span::after{
+	background-color: var(--primary);
+	border-color: var(--primary);
+}
+.category-checkmark label input:checked + span::before,
+.category-radiomark label input:checked + span::before{
+	opacity: 1;
+}
+.filter_block ul li input:checked + span{
+	color: var(--primary);
+	font-weight: var(--fw-500);
+}
+.filter_mobile>span{
+	border: 1px solid var(--gray-color);
+    min-height: 52px;
+    border-radius: var(--radius-10);
+	display: inline-block;
+    padding: 15px 30px;
+	display: flex;
+	display: -webkit-flex;
+    align-items: center;
+    -webkit-align-items: center;
+    justify-content: center;
+    -webkit-justify-content: center;
+    width: max-content;
+	margin-left: auto;
+	cursor: pointer;
+}
+.filter_block .summary_list li{
+	display: flex;
+	display: -webkit-flex;
+	flex-wrap: wrap;
+	-webkit-flex-wrap: wrap;
+}

@@ -1,0 +1,95 @@
+/*==============================
+    1.5 Category Section
+==============================*/
+.shape-area1::before{
+    content: '';
+    position: absolute;
+    left: 0;
+    bottom: -130px;
+    width: 520px;
+    height: 630px;
+    background-color: #F5FFE8;
+    border-radius: 60%;
+    z-index: -1;
+    filter: blur(150px);
+	opacity: 0.6;
+}
+.shape-area1::after{
+    content: '';
+    position: absolute;
+    right: 0;
+    top: 0;
+    width: 858px;
+    height: 932px;
+    background: linear-gradient(322deg, rgba(214,247,251,1) 0%, rgba(174,227,186,1) 100%);
+    border-radius: 50%;
+    z-index: -1;
+    filter: blur(150px);
+	opacity: 0.25;
+}
+.shape-contarea1::before{
+	content: '';
+    position: absolute;
+    left: 50%;
+    top: 60px;
+    width: 520px;
+    height: 630px;
+    background-color: #F5FFE8;
+    border-radius: 60%;
+    z-index: -1;
+    filter: blur(150px);
+	opacity: 0.3;
+	transform: translateX(-50%);
+	-webkit-transform: translateX(-50%);
+}
+.shape-afternone::after,
+.shape-beforenone::before{
+	display: none;
+}
+.shape-positionleft::after{
+	right: inherit;
+	left: 0;
+}
+.cate-box{
+	background-color: var(--white);
+	border-radius: var(--radius-10);
+	border: 1px solid transparent;
+	padding: 16px;
+	display: flex;
+	display: -webkit-flex;
+	flex-wrap: wrap;
+	-webkit-flex-wrap: wrap;
+	transition: var(--ease-transition);
+	margin-bottom: 25px;
+	box-shadow: 0 25px 90px rgba(0, 0, 0, 0.04);
+	-webkit-box-shadow: 0 25px 90px rgba(0, 0, 0, 0.04);
+}
+.cate-box:hover{
+	border-color: rgba(0, 175, 116, 0.2);
+}
+.cate-icon{
+	flex: 0 0 100px;
+	-webkit-flex: 0 0 100px;
+	width: 100px;
+	height: 100px;
+	line-height: 100px;
+	text-align: center;
+	border-radius: var(--radius-10);
+	transition: var(--ease-transition);
+}
+.cate-box:hover .cate-icon{
+	background-color: var(--primary);
+}
+.cate-box:hover .cate-icon svg path{
+	fill: var(--white);
+	transition: var(--ease-transition);
+}
+.cate-box:hover .cate-icon img{
+	filter: brightness(0) invert(1);
+	-webkit-filter: brightness(0) invert(1);
+}
+.cate-content{
+	flex: 0 0 calc(100% - 100px);
+	-webkit-flex: 0 0 calc(100% - 100px);
+	padding-left: 20px;
+}

@@ -1,0 +1,34 @@
+/*==============================
+    1.4 Truested Company Section
+==============================*/
+.trust_company{
+	background-image: url('../images/below-hero-bg.png');
+	background-repeat: no-repeat;
+	background-position: top center;
+	background-size: contain;
+}
+.trust_company_inner{
+	background-color: rgba(255,255,255,0.3);
+	border: 2px solid rgba(255,255,255,0.5);
+	padding: 40px;
+	border-radius: 20px;
+	box-shadow: 0 25px 40px rgba(0,0,0,0.03);
+	-webkit-box-shadow: 0 25px 40px rgba(0,0,0,0.03);
+}
+.clogo-slide .item img{
+	max-width: 140px;
+	margin: 0 auto;
+	filter: grayscale(1);
+	-webkit-filter: grayscale(1);
+	transition: var(--ease-transition);
+}
+.clogo-slide .item img:hover{
+	filter: grayscale(0);
+	-webkit-filter: grayscale(0);
+}
+.clogo-slide .owl-stage{
+	display: flex;
+	display: -webkit-flex;
+	align-items: center;
+	-webkit-align-items: center;
+}

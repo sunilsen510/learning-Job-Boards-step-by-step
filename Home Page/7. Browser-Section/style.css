@@ -1,0 +1,178 @@
+/*==============================
+    1.7 Browse Jobs Section
+==============================*/
+.shape-area2::before{
+	content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 640px;
+    height: 745px;
+    background-color: #F5FFE8;
+    border-radius: 50%;
+    z-index: -1;
+    filter: blur(150px);
+	transform: translateY(-50%);
+	-webkit-transform: translateY(-50%);
+	opacity: 0.7;
+}
+.shape-area2::after{
+	content: '';
+    position: absolute;
+    right: 0;
+    top: 100px;
+    width: 350px;
+    height: 380px;
+    background: linear-gradient(322deg, rgba(214,247,251,1) 0%, rgba(174,227,186,1) 100%);
+    border-radius: 50%;
+    z-index: -1;
+    filter: blur(150px);
+	opacity: 0.4;
+}
+.shape-contarea2::before{
+	content: '';
+    position: absolute;
+    left: 0;
+    top: 50%;
+    width: 520px;
+    height: 630px;
+    background: linear-gradient(322deg, rgba(214,247,251,1) 0%, rgba(174,227,186,1) 100%);
+    border-radius: 50%;
+    z-index: -1;
+    filter: blur(150px);
+	opacity: 0.3;
+	transform: translateY(-50%);
+	-webkit-transform: translateY(-50%);
+}
+.job_tabs .nav-tabs{
+	border: none;
+	justify-content: center;
+	-webkit-justify-content: center;
+	background-color: rgba(255,255,255,1);
+	box-shadow: 0 25px 90px rgba(0, 0, 0, 0.07);
+	-webkit-box-shadow: 0 25px 90px rgba(0, 0, 0, 0.07);
+	border-radius: 80px;
+	width: max-content;
+    margin: 0 auto;
+	border: 1px solid rgba(0, 175, 116, 0.2);
+}
+.job_tabs .nav-item{
+	padding: 0;
+	margin: 0 !important;
+}
+.job_tabs .nav-item .nav-link{
+	font-weight: var(--fw-500);
+	color: var(--secondary);
+	min-width: 212px;
+	padding: 16px 10px;
+	border-radius: 80px;
+	border: none;
+}
+.job_tabs .nav-item .nav-link.active{
+	background-color: var(--primary);
+	color: var(--white);
+}
+.tcontent-area{
+	border-radius: 16px;
+	border: 1px solid rgba(0, 175, 116, 0.2);
+	background-color: var(--white);
+	box-shadow: 0 25px 90px rgba(0, 0, 0, 0.04);
+	-webkit-box-shadow: 0 25px 90px rgba(0, 0, 0, 0.04);
+	padding: 50px;
+	margin-top: 50px;
+	display: flex;
+	display: -webkit-flex;
+    justify-content: space-between;
+	-webkit-justify-content: space-between;
+	transition: var(--ease-transition);
+}
+.tcontent-area+.tcontent-area{
+	margin-top: 30px;
+}
+.tcontent-area .left-Tab{
+	flex: 0 0 calc(100% - 310px);
+	-webkit-flex: 0 0 calc(100% - 310px);
+	display: flex;
+	display: -webkit-flex;
+    flex-wrap: wrap;
+	-webkit-flex-wrap: wrap;
+}
+.tab-icon{
+	flex: 0 0 100px;
+	-webkit-flex: 0 0 100px;
+	align-self: flex-start;
+	-webkit-align-self: flex-start;
+	max-width: 100px;
+	text-align: center;
+	line-height: 100px;
+	border-radius: 0 50% 50% 50%;
+	background-color: #f9f9f9;
+}
+.tcontent-area .right-Tab{
+	flex: 0 0 310px;
+	-webkit-flex: 0 0 310px;
+	padding-left: 50px;
+	text-align: center;
+	display: flex;
+	display: -webkit-flex;
+    flex-wrap: wrap;
+	-webkit-flex-wrap: wrap;
+    align-content: center;
+	-webkit-align-content: center;
+    justify-content: center;
+	-webkit-justify-content: center;
+	position: relative;
+}
+.tcontent-area .right-Tab::before{
+	content: '';
+    position: absolute;
+    left: 0;
+    top: 0;
+    width: 1px;
+    height: 100%;
+    background: linear-gradient(0deg, rgba(0, 0, 0, 0.03) 0%, rgba(0, 0, 0, 0.1) 50%, rgba(0, 0, 0, 0.03) 100%);
+}
+.tcontent-area .right-Tab .job-package{
+	color: var(--secondary);
+	font-size: 22px;
+	font-weight: var(--fw-700);
+}
+.tcontent-area .right-Tab .total_exp{
+	margin-top: 10px;
+	margin-bottom: 0;
+}
+.job-type{
+	display: flex;
+	display: -webkit-flex;
+	flex-wrap: wrap;
+	-webkit-flex-wrap: wrap;
+	gap: 16px;
+}
+.job-type>li{
+	display: inline-block;
+	border: 1px solid rgba(0, 175, 116, 0.2);
+	color: var(--secondary);
+	border-radius: 50px;
+	min-width: 120px;
+	text-align: center;
+	padding: 10px;
+	transition: var(--ease-transition);
+}
+.company-location{
+	display: flex;
+	align-items: center;
+	margin-bottom: 30px;
+}
+.company-location>span{
+	margin-right: 10px;
+}
+.tab-relcontent{
+	padding-left: 30px;
+	padding-right: 30px;
+	max-width: calc(100% - 100px);
+	flex: 0 0 calc(100% - 100px);
+	-webkit-flex: 0 0 calc(100% - 100px);
+}
+.tab-icon img{
+	width: 50px;
+}
